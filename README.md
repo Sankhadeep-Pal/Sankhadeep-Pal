@@ -1,54 +1,38 @@
-# Hi, I'm Sankhadeep! 👋
-‎ ‎ ‎ ‎ ‎ 
-## 🚀 About Me
-I am a 1st Year B.Tech CSE student at Aliah University, New Town. While I might be early in my journey, I am a **hardcore worker** dedicated to mastering the art of software engineering. I don't believe in shortcuts—only in consistent, daily effort to bridge the gap between "beginner" and "expert."
+# Hi 👋, I'm Sankhadeep Pal
 
-- 🛠️ **Current Focus:** Deep-diving into the MERN Stack and mastering Data Structures & Algorithms.
-- 💡 **Philosophy:** "Hard work beats talent when talent doesn't work hard." I'm here to outwork the challenges.
-- 🎯 **Goal:** To become a Super Software Engineer by building high-impact, open-source projects.
-‎ ‎ ‎ ‎ 
+### CSE Undergraduate | Software Developer | Exploring Low-Level & Embedded Systems
+
+I'm a Computer Science undergraduate at **Aliah University**, passionate about understanding how software works — from high-level web applications to low-level hardware interactions.
+
+I started my journey with web development, building applications with the MERN stack. Over time, my curiosity shifted towards **systems programming, firmware development, and digital electronics**.
+
+I enjoy learning by building, experimenting, breaking things, and figuring out how they work under the hood.
+
 ---
-‎ ‎ ‎ ‎ 
-## 💻 Tech Stack
-### Frontend & Backend (MERN)
-- **Database:** MongoDB, MySQL
-- **Backend:** Node.js, Express.js
-- **Frontend:** React.js, HTML5, CSS3, JavaScript (ES6+)
-‎ ‎ ‎ ‎ 
-### Programming Languages
-- **Primary:** C++ (Focused on DSA), JavaScript
-- **Foundational:** C
-‎ ‎ ‎ ‎ ‎ 
-### Tools & Platforms
-- **Version Control:** Git, GitHub
-- **Editor:** VS Code, Neovim
-- **OS:** Windows / Linux (Learning)
-‎ ‎ ‎ ‎ ‎ 
----
-‎ ‎ ‎ ‎ ‎ ‎ ‎ 
-## 🛠️ What I’m Doing Right Now
-- **DSA Grind:** Actively solving problems in C++ to strengthen my logic and algorithmic thinking.
-- **Web Refinement:** Polishing my MERN stack skills by building real-world projects that solve actual problems.
-- **Hackathon Ready:** Seeking opportunities to collaborate, break things, and rebuild them better in a team environment.
-‎ ‎ ‎ ‎ ‎ 
----
-‎ ‎ ‎ ‎ ‎ 
-## 🤝 Let's Connect!
-I am always open to networking with experienced engineers and fellow students who are passionate about innovation. If you're looking for a developer who won't stop until the job is done, let's talk!
 
-- **LinkedIn:** https://www.linkedin.com/in/sankhadeeppal/
-- **Email:** sankhadeeppal04@gmail.com
-<!--
-**Sankhadeep-Pal/Sankhadeep-Pal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 What I'm Exploring
 
-Here are some ideas to get you started:
+- 🔌 **Embedded Systems:** Exploring AVR microcontrollers and firmware development.
+- ⚙️ **Systems Programming:** Strengthening my C/C++ fundamentals and understanding low-level concepts.
+- 🎮 **Graphics Programming:** Experimenting with Raylib and TUI-based graphics.
+- 🌐 **Web Development:** Building applications using the MERN stack.
+- 🧠 **Problem Solving:** Practicing Data Structures & Algorithms to improve logical and algorithmic thinking.
+- 📄 Know about my experiences **[Resume](https://drive.google.com/file/d/1ZXfTOB0D_reiWjaa0eeDjG1DrPYoU9Pn/view?usp=sharing)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://github.com/Sankhadeep-Pal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="Sankhadeep-Pal" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/sankhadeeppal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sankhadeeppal" height="30" width="40" /></a>
+<a href="https://instagram.com/sankhadeep_pal_1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="sankhadeep_pal_1" height="30" width="40" /></a>
+<a href="https://leetcode.com/bstuv3u40d" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="bstuv3u40d" height="30" width="40" /></a>
+</p>
+
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/arduino" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=arduino" alt="arduino" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/bootstrap" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=bootstrap" alt="bootstrap" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/c" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=c" alt="c" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/cplusplus" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=cpp" alt="cplusplus" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/express" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=express" alt="express" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/java" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=java" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mongodb" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postman" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postman" alt="postman" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tailwind" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tailwind" alt="tailwind" width="40" height="40"/> </a></p>
+
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Sankhadeep-Pal&show_icons=true&locale=en&layout=compact" alt="Sankhadeep-Pal" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=Sankhadeep-Pal&show_icons=true&locale=en" alt="Sankhadeep-Pal" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Sankhadeep-Pal&" alt="Sankhadeep-Pal" /></p>
+
